@@ -13,11 +13,12 @@
     </td>
     <td valign="middle">
       <strong>César Nascimento</strong> — Founder of <a href="https://inmotionstudio.netlify.app/">InMotion Studio</a>.<br/>
-      I edit short-form &amp; long-form video with an AI-accelerated workflow and design fast, conversion-focused landing pages for founders, creators, and brands.<br/><br/>
+      I edit short-form &amp; long-form video with motion graphics using an AI-accelerated workflow, and design fast, conversion-focused landing pages for founders, creators, and brands.<br/><br/>
       <strong><a href="https://blayk11.github.io/">Full Portfolio ↗</a></strong> ·
-      <a href="https://inmotionstudio.netlify.app/">InMotion Studio ↗</a> ·
+      <a href="https://inmotionstudio.netlify.app/">Video &amp; Motion Editing ↗</a> ·
       <a href="mailto:c.inmotion.design@gmail.com">c.inmotion.design@gmail.com</a> ·
-      <a href="https://instagram.com/c.inmotion.studio">@c.inmotion.studio</a>
+      <a href="https://instagram.com/c.inmotion.studio">@c.inmotion.studio</a> ·
+      <a href="https://instagram.com/blayk11">@blayk11</a>
     </td>
   </tr>
 </table>
@@ -36,22 +37,6 @@
       <sub>Complete urban streetwear visual identity and lookbook inspired by 90s/2000s skate culture.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://inmotionbranding.netlify.app/guruas/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/guruas.png" alt="Gu Ruas Treinador" width="100%" />
-      </a><br/>
-      <strong><a href="https://inmotionbranding.netlify.app/guruas/">Gu Ruas Treinador ↗</a></strong><br/>
-      <sub>High-impact athletic coaching landing page and custom mascot branding.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://inmotionstudio.netlify.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/inmotionstudio.png" alt="InMotion Studio" width="100%" />
-      </a><br/>
-      <strong><a href="https://inmotionstudio.netlify.app/">InMotion Studio ↗</a></strong><br/>
-      <sub>Async post-production studio site built around 12h/24h video delivery.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://organizeprime.netlify.app/">
         <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/organizeprime.png" alt="OrganizePrime" width="100%" />
       </a><br/>
@@ -59,18 +44,34 @@
       <sub>Clean SaaS landing page for sales, inventory, and finance management.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://jemm.netlify.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/jemm.png" alt="JEMM JSON Prompt Builder" width="100%" />
+      <a href="https://inmotionstudio.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/inmotionstudio.png" alt="InMotion Studio" width="100%" />
       </a><br/>
-      <strong><a href="https://jemm.netlify.app/">JEMM — Prompt Builder ↗</a></strong><br/>
-      <sub>Neo-brutalist web app for structured JSON prompts in AI image workflows.</sub>
+      <strong><a href="https://inmotionstudio.netlify.app/">InMotion Studio ↗</a></strong><br/>
+      <sub>Async video editing &amp; motion graphics site built around 12h/24h delivery.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://totalcard.vercel.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/totalcard.png" alt="TotalCard Financeira" width="100%" />
+      </a><br/>
+      <strong><a href="https://totalcard.vercel.app/">TotalCard Financeira ↗</a></strong><br/>
+      <sub>Trust-focused financial services landing page built for fast inquiries.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://b11armacad.vercel.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/b11armacad.png" alt="ArmaCAD" width="100%" />
+      <a href="https://rpassessoria60dias.vercel.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/rpassessoria60dias.png" alt="RP Assessoria 60-Day Program" width="100%" />
       </a><br/>
-      <strong><a href="https://b11armacad.vercel.app/">ArmaCAD ↗</a></strong><br/>
-      <sub>Browser-based structural engineering CAD tool for steel rebar detailing.</sub>
+      <strong><a href="https://rpassessoria60dias.vercel.app/">RP Assessoria — 60-Day Program ↗</a></strong><br/>
+      <sub>High-contrast fitness campaign landing page engineered for lead conversion.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://nafig.vercel.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/nafigstudio.png" alt="NAFIG Studio" width="100%" />
+      </a><br/>
+      <strong><a href="https://nafig.vercel.app/">NAFIG Studio ↗</a></strong><br/>
+      <sub>Gallery-grade storefront for custom resin action figures and collectibles.</sub>
     </td>
   </tr>
 </table>
@@ -81,7 +82,7 @@
 
 ---
 
-### Video Editing & Turnaround
+### Video Editing, Motion Graphics & Turnaround
 
 - **12h turnaround** for Reels, TikToks &amp; YouTube Shorts (any niche)
 - **24h turnaround** for long-form YouTube videos
@@ -93,8 +94,8 @@
 
 ### Contact
 
-- **Portfolio:** [blayk11.github.io](https://blayk11.github.io/)
-- **Studio:** [inmotionstudio.netlify.app](https://inmotionstudio.netlify.app/)
+- **Full Portfolio:** [blayk11.github.io](https://blayk11.github.io/)
+- **Video & Motion Editing:** [inmotionstudio.netlify.app](https://inmotionstudio.netlify.app/)
 - **Email:** [c.inmotion.design@gmail.com](mailto:c.inmotion.design@gmail.com)
-- **Instagram:** [@c.inmotion.studio](https://instagram.com/c.inmotion.studio)
+- **Studio Instagram:** [@c.inmotion.studio](https://instagram.com/c.inmotion.studio) · **Personal:** [@blayk11](https://instagram.com/blayk11)
 - **Timezone:** Brazil (UTC-3) — Full US timezone overlap
