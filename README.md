@@ -53,11 +53,11 @@
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://totalcard.vercel.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/totalcard.png" alt="TotalCard Financeira" width="100%" />
+      <a href="https://setupranking.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/setupranking.png" alt="PC Master Ranking" width="100%" />
       </a><br/>
-      <strong><a href="https://totalcard.vercel.app/">TotalCard Financeira ↗</a></strong><br/>
-      <sub>Trust-focused financial services landing page built for fast inquiries.</sub>
+      <strong><a href="https://setupranking.netlify.app/">PC Master Ranking ↗</a></strong><br/>
+      <sub>Bold neo-brutalist hardware benchmark podium for Cinebench and SketchUp scores.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://rpassessoria60dias.vercel.app/">
@@ -67,11 +67,11 @@
       <sub>High-contrast fitness campaign landing page engineered for lead conversion.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://nafig.vercel.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/nafigstudio.png" alt="NAFIG Studio" width="100%" />
+      <a href="https://jemm.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/jemm.png" alt="JEMM JSON Prompt Builder" width="100%" />
       </a><br/>
-      <strong><a href="https://nafig.vercel.app/">NAFIG Studio ↗</a></strong><br/>
-      <sub>Gallery-grade storefront for custom resin action figures and collectibles.</sub>
+      <strong><a href="https://jemm.netlify.app/">JEMM — Prompt Builder ↗</a></strong><br/>
+      <sub>Neo-brutalist web app for crafting structured JSON prompts for AI image workflows.</sub>
     </td>
   </tr>
 </table>
