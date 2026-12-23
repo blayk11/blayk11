@@ -1,50 +1,100 @@
-## 👋 Hey, I'm César
+<p align="center">
+  <a href="https://blayk11.github.io/" target="_blank">
+    <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/profile-banner.svg" alt="César Nascimento — InMotion Studio | Video Editing & Landing Pages" width="100%" />
+  </a>
+</p>
 
-> #### Reading data to understand real-world scenarios — and applying AI to create solutions.  
-> #### Analytical and creative by nature: I explore data, build tools, and experiment with design.  
-> #### — Someone who solves problems with clarity and codes with purpose.  
-
----
-
-## 🔧 Tools I use (or getting familiar with)
-
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)  
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)  
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)  
-![scikit-learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)  
-
----
-
-## 📊 GitHub Stats
-
-![Caio's GitHub Stats](https://github-readme-stats.vercel.app/api?username=blayk11&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=blayk11&layout=compact&theme=radical)
-
----
-
-## 🌐 Languages & Tech I Work With
-
-### Programming & Scripting
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)  
-![Shell](https://img.shields.io/badge/-Shell_Script-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)  
-![Batch](https://img.shields.io/badge/-Batch-000000?style=flat-square&logo=windows-terminal&logoColor=white)  
-
-### Markup & Styling
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)  
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)  
-
-### Stack Summary
-- **Frontend:** React 19, Vite, Tailwind CSS  
-- **Backend:** Node.js, Express  
-- **Database:** PostgreSQL  
-- **Tools:** Vitest (Testing), TypeScript (Compilation)   
+<table>
+  <tr>
+    <td width="110" align="center" valign="middle">
+      <a href="https://blayk11.github.io/">
+        <img src="https://avatars.githubusercontent.com/u/39811644?v=4" width="92" height="92" alt="César Nascimento" />
+      </a>
+    </td>
+    <td valign="middle">
+      <strong>César Nascimento</strong> — Founder of <a href="https://inmotionstudio.netlify.app/">InMotion Studio</a>.<br/>
+      I edit short-form &amp; long-form video with an AI-accelerated workflow and design fast, conversion-focused landing pages for founders, creators, and brands.<br/><br/>
+      <strong><a href="https://blayk11.github.io/">Full Portfolio ↗</a></strong> ·
+      <a href="https://inmotionstudio.netlify.app/">InMotion Studio ↗</a> ·
+      <a href="mailto:c.inmotion.design@gmail.com">c.inmotion.design@gmail.com</a> ·
+      <a href="https://instagram.com/c.inmotion.studio">@c.inmotion.studio</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 👀 Visitors
+### Selected Web & Design Work
 
-![Visitor Count](https://komarev.com/ghpvc/?username=blayk11&color=blue&style=flat-square)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://inmotionstudio.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/inmotionstudio.png" alt="InMotion Studio" width="100%" />
+      </a><br/>
+      <strong><a href="https://inmotionstudio.netlify.app/">InMotion Studio ↗</a></strong><br/>
+      <sub>Async post-production studio site built around 12h/24h video delivery.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://inmotionbranding.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/inmotionbranding.png" alt="InMotion Branding" width="100%" />
+      </a><br/>
+      <strong><a href="https://inmotionbranding.netlify.app/">InMotion Branding ↗</a></strong><br/>
+      <sub>Dark editorial hub for visual identity case studies and lookbooks.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://organizeprime.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/organizeprime.png" alt="OrganizePrime" width="100%" />
+      </a><br/>
+      <strong><a href="https://organizeprime.netlify.app/">OrganizePrime ↗</a></strong><br/>
+      <sub>Clean SaaS landing page for sales, inventory, and finance management.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://nafig.vercel.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/nafigstudio.png" alt="NAFIG Studio" width="100%" />
+      </a><br/>
+      <strong><a href="https://nafig.vercel.app/">NAFIG Studio ↗</a></strong><br/>
+      <sub>Gallery-grade storefront for custom resin action figures and collectibles.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://jemm.netlify.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/jemm.png" alt="JEMM JSON Prompt Builder" width="100%" />
+      </a><br/>
+      <strong><a href="https://jemm.netlify.app/">JEMM — Prompt Builder ↗</a></strong><br/>
+      <sub>Neo-brutalist web app for structured JSON prompts in AI image workflows.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://b11armacad.vercel.app/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/b11armacad.png" alt="ArmaCAD" width="100%" />
+      </a><br/>
+      <strong><a href="https://b11armacad.vercel.app/">ArmaCAD ↗</a></strong><br/>
+      <sub>Browser-based structural engineering CAD tool for steel rebar detailing.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <strong><a href="https://blayk11.github.io/#work">View all 13 live projects &rarr;</a></strong>
+</p>
+
+---
+
+### Video Editing & Turnaround
+
+- **12h turnaround** for Reels, TikToks &amp; YouTube Shorts (any niche)
+- **24h turnaround** for long-form YouTube videos
+- **4–8 Shorts / day** capacity for a single client using a custom AI-assisted pipeline for speed and visual consistency
+- **Before / After Demo:** [Watch Raw Reel vs Edited on YouTube ↗](https://www.youtube.com/watch?v=hrPDWBNylc8)
+- **Own Channels:** **B11_Recaps** (English Shorts) · **NSouTI** (Tech &amp; AI in Portuguese)
+
+---
+
+### Contact
+
+- **Portfolio:** [blayk11.github.io](https://blayk11.github.io/)
+- **Studio:** [inmotionstudio.netlify.app](https://inmotionstudio.netlify.app/)
+- **Email:** [c.inmotion.design@gmail.com](mailto:c.inmotion.design@gmail.com)
+- **Instagram:** [@c.inmotion.studio](https://instagram.com/c.inmotion.studio)
+- **Timezone:** Brazil (UTC-3) — Full US timezone overlap
