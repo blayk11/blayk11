@@ -13,7 +13,7 @@
     </td>
     <td valign="middle">
       <strong>César Nascimento</strong> — Founder of <a href="https://inmotionstudio.netlify.app/">InMotion Studio</a>.<br/>
-      I edit short-form &amp; long-form video with motion graphics using an AI-accelerated workflow, and design fast, conversion-focused landing pages for founders, creators, and brands.<br/><br/>
+      I edit short-form &amp; long-form video with motion graphics using an AI-accelerated workflow, and design fast, conversion-focused landing pages and web apps for founders, creators, and brands.<br/><br/>
       <strong><a href="https://blayk11.github.io/">Full Portfolio ↗</a></strong> ·
       <a href="https://inmotionstudio.netlify.app/">Video &amp; Motion Editing ↗</a> ·
       <a href="mailto:c.inmotion.design@gmail.com">c.inmotion.design@gmail.com</a> ·
@@ -41,7 +41,7 @@
         <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/organizeprime.png" alt="OrganizePrime" width="100%" />
       </a><br/>
       <strong><a href="https://organizeprime.netlify.app/">OrganizePrime ↗</a></strong><br/>
-      <sub>Clean SaaS landing page for sales, inventory, and finance management.</sub>
+      <sub>Business management SaaS platform for sales, inventory, and cash-flow control.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://inmotionstudio.netlify.app/">
@@ -77,7 +77,7 @@
 </table>
 
 <p align="right">
-  <strong><a href="https://blayk11.github.io/#work">View all 15 live projects &rarr;</a></strong>
+  <strong><a href="https://blayk11.github.io/#work">View all 14 live projects &rarr;</a></strong>
 </p>
 
 ---
@@ -88,7 +88,7 @@
 - **24h turnaround** for long-form YouTube videos
 - **4–8 Shorts / day** capacity for a single client using a custom AI-assisted pipeline for speed and visual consistency
 - **Before / After Demo:** [Watch Raw Reel vs Edited on YouTube ↗](https://www.youtube.com/watch?v=hrPDWBNylc8)
-- **Own Channels:** **B11_Recaps** (English Shorts) · **NSouTI** (Tech &amp; AI in Portuguese)
+- **Own Channels:** [B11_Recaps ↗](https://www.youtube.com/@B11Recaps) (English Shorts) · [NSouTI ↗](https://www.youtube.com/@nsouti) (Tech &amp; AI in Portuguese)
 
 ---
 
