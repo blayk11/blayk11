@@ -6,9 +6,9 @@
 
 <table>
   <tr>
-    <td width="110" align="center" valign="middle">
+    <td width="118" align="center" valign="middle">
       <a href="https://blayk11.github.io/">
-        <img src="https://avatars.githubusercontent.com/u/39811644?v=4" width="92" height="92" alt="César Nascimento" />
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/cesar-hero.jpg" width="100" height="100" alt="César Nascimento — InMotion Studio" />
       </a>
     </td>
     <td valign="middle">
@@ -29,34 +29,34 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://inmotionbranding.netlify.app/barreto/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/barreto_streetwear.png" alt="BARRETO Streetwear" width="100%" />
+      </a><br/>
+      <strong><a href="https://inmotionbranding.netlify.app/barreto/">BARRETO Streetwear ↗</a></strong><br/>
+      <sub>Complete urban streetwear visual identity and lookbook inspired by 90s/2000s skate culture.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://inmotionbranding.netlify.app/guruas/">
+        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/guruas.png" alt="Gu Ruas Treinador" width="100%" />
+      </a><br/>
+      <strong><a href="https://inmotionbranding.netlify.app/guruas/">Gu Ruas Treinador ↗</a></strong><br/>
+      <sub>High-impact athletic coaching landing page and custom mascot branding.</sub>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://inmotionstudio.netlify.app/">
         <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/inmotionstudio.png" alt="InMotion Studio" width="100%" />
       </a><br/>
       <strong><a href="https://inmotionstudio.netlify.app/">InMotion Studio ↗</a></strong><br/>
       <sub>Async post-production studio site built around 12h/24h video delivery.</sub>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://inmotionbranding.netlify.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/inmotionbranding.png" alt="InMotion Branding" width="100%" />
-      </a><br/>
-      <strong><a href="https://inmotionbranding.netlify.app/">InMotion Branding ↗</a></strong><br/>
-      <sub>Dark editorial hub for visual identity case studies and lookbooks.</sub>
-    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://organizeprime.netlify.app/">
         <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/organizeprime.png" alt="OrganizePrime" width="100%" />
       </a><br/>
       <strong><a href="https://organizeprime.netlify.app/">OrganizePrime ↗</a></strong><br/>
       <sub>Clean SaaS landing page for sales, inventory, and finance management.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://nafig.vercel.app/">
-        <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/shots/nafigstudio.png" alt="NAFIG Studio" width="100%" />
-      </a><br/>
-      <strong><a href="https://nafig.vercel.app/">NAFIG Studio ↗</a></strong><br/>
-      <sub>Gallery-grade storefront for custom resin action figures and collectibles.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://jemm.netlify.app/">
@@ -76,7 +76,7 @@
 </table>
 
 <p align="right">
-  <strong><a href="https://blayk11.github.io/#work">View all 13 live projects &rarr;</a></strong>
+  <strong><a href="https://blayk11.github.io/#work">View all 15 live projects &rarr;</a></strong>
 </p>
 
 ---
