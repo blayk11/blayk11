@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://blayk11.github.io/" target="_blank">
-    <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/profile-banner.svg" alt="César Nascimento — InMotion Studio | Video Editing & Landing Pages" width="100%" />
+    <img src="https://raw.githubusercontent.com/blayk11/blayk11.github.io/main/assets/profile-banner.svg" alt="César Nascimento — InMotion Studio | Video, Motion Graphics & Landing Pages" width="100%" />
   </a>
 </p>
 
@@ -13,9 +13,9 @@
     </td>
     <td valign="middle">
       <strong>César Nascimento</strong> — Founder of <a href="https://inmotionstudio.netlify.app/">InMotion Studio</a>.<br/>
-      I edit short-form &amp; long-form video with motion graphics using an AI-accelerated workflow, and design fast, conversion-focused landing pages and web apps for founders, creators, and brands.<br/><br/>
+      I craft short-form &amp; long-form video edits, clean motion graphics, and fast, conversion-focused landing pages and web apps for founders, creators, and brands.<br/><br/>
       <strong><a href="https://blayk11.github.io/">Full Portfolio ↗</a></strong> ·
-      <a href="https://inmotionstudio.netlify.app/">Video &amp; Motion Editing ↗</a> ·
+      <a href="https://inmotionstudio.netlify.app/">Video &amp; Motion Rates ↗</a> ·
       <a href="mailto:c.inmotion.design@gmail.com">c.inmotion.design@gmail.com</a> ·
       <a href="https://instagram.com/c.inmotion.studio">@c.inmotion.studio</a> ·
       <a href="https://instagram.com/blayk11">@blayk11</a>
@@ -82,12 +82,12 @@
 
 ---
 
-### Video Editing, Motion Graphics & Turnaround
+### Services, Turnaround & Starting Rates
 
-- **12h turnaround** for Reels, TikToks &amp; YouTube Shorts (any niche)
-- **24h turnaround** for long-form YouTube videos
-- **4–8 Shorts / day** capacity for a single client using a custom AI-assisted pipeline for speed and visual consistency
-- **Before / After Demo:** [Watch Raw Reel vs Edited on YouTube ↗](https://www.youtube.com/watch?v=hrPDWBNylc8)
+- **Short-Form Video & Motion (12h):** From **$75 / cut** (Reels, TikToks &amp; YouTube Shorts — up to 4–8 Shorts/day capacity)
+- **Long-Form YouTube (24h):** From **$280 / video** (retention pacing, B-roll rhythm &amp; custom motion graphics)
+- **Landing Pages & Brand Sites:** From **$490** (3–5 days, design + code)
+- **Web Apps & Custom Tools:** From **$950** (custom scope)
 - **Own Channels:** [B11_Recaps ↗](https://www.youtube.com/@B11Recaps) (English Shorts) · [NSouTI ↗](https://www.youtube.com/@nsouti) (Tech &amp; AI in Portuguese)
 
 ---
@@ -95,7 +95,7 @@
 ### Contact
 
 - **Full Portfolio:** [blayk11.github.io](https://blayk11.github.io/)
-- **Video & Motion Editing:** [inmotionstudio.netlify.app](https://inmotionstudio.netlify.app/)
+- **Video & Motion Rate Card:** [inmotionstudio.netlify.app/#pricing](https://inmotionstudio.netlify.app/#pricing)
 - **Email:** [c.inmotion.design@gmail.com](mailto:c.inmotion.design@gmail.com)
 - **Studio Instagram:** [@c.inmotion.studio](https://instagram.com/c.inmotion.studio) · **Personal:** [@blayk11](https://instagram.com/blayk11)
-- **Timezone:** Brazil (UTC-3) — Full US timezone overlap
+- **Timezone:** Brazil (UTC-3) — Strong US East Coast &amp; European overlap
